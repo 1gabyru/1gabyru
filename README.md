@@ -1,16 +1,13 @@
-## Hi there 👋
+## Olá, me chamo Gabriela 👋
 
-<!--
-**1gabyru/1gabyru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+* Sou estudante de Análise e Desenvolvimento de Sistemas!
+* Formada e atuante na Aréa de Desing de Moda
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![eusexua](https://media.tenor.com/Gz408T11T8gAAAAi/wiggle-cat-wiggle.gif)
+
+</br>
+<div align="center">
+<a href="https://github-readme-stats.anuraghazra1.vercel.app/api?username=1gabyru"><img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=1gabyru&show_icons=true&include_all_commits=true&theme=radical" alt="Anurag's github stats"/>
+</a>
+</div>
